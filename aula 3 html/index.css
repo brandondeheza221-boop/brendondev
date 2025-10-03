@@ -1,0 +1,23 @@
+body{
+    background-image: url(undertale-1.webp); background-repeat: no-repeat;
+    background-attachment: fixed; background-size:cover ;
+
+    h1{font-family:"chau philomene one", sans-serif; color: rgb(250, 255, 255);text-align: center;}
+
+    h2{font-family: 'Franklin gothic Medium', 'Arial Narrow',Arial,sans-serif; color: rgb(250, 255, 255)}
+
+    h3{font-family: 'Courier New', Courier, monospace; color: rgb(250, 255, 255)}
+
+    p{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;color: beige
+    ; font-style: italic;}
+
+    li{color: aliceblue;}
+
+    i{color: rgb(250, 255, 255)}
+
+    a{color: rgb(250, 255, 255)}
+
+    div img{width:350px ;height:350px ; border: rgb(248, 248, 246) solid 20px;}
+
+    div{display: flex; justify-content: center;}
+} 

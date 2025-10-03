@@ -1,0 +1,13 @@
+body{
+    background-image: url(card.jpg); background-repeat: no-repeat;
+    background-attachment: fixed; background-size:cover ;
+
+    h1{font-family:"chau philomene one", sans-serif; color: rgb(181, 190, 202);text-align: center;
+        text-decoration: overline underline;}
+        p{color: rgb(252, 248, 248);}
+
+        label{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;color: beige;}
+
+        input{color: rgb(30, 117, 248);}
+
+}
