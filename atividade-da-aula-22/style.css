@@ -1,0 +1,77 @@
+body{
+    background-color: rgb(0, 153, 255);
+}
+h1{
+    color: rgb(14, 14, 15);
+    display: flex;
+    justify-content: center;
+    background-color: rgb(0, 0, 255);
+    color: rgb(211, 205, 197);
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+h2{
+    color: rgb(14, 14, 15);
+    display: flex;
+    justify-content: center;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: rgb(0, 0, 255);
+    color: rgb(211, 205, 197);
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    background-color: rgb(0, 218, 247);
+    border: 2px solid rgb(17, 0, 255);
+    border-radius: 10px;
+    padding: 30px;
+    margin: 35px;
+}
+
+li{
+    display: flex;
+    justify-content: center;
+}
+
+.div1{
+    display: flex;
+    justify-content: center;
+}
+
+.empresa{
+    width: 650px;
+    height: 450px;
+    border: 3px solid rgb(12, 8, 240);
+    border-radius: 10px;
+}
+
+.navega{
+    justify-content: center;
+    display: flex;
+}
+
+.menu{
+    color: rgb(10, 10, 10);
+    text-decoration: none;
+    padding: 10px;
+    margin: 25px;
+    background-color: rgb(20, 205, 230);
+    border-radius: 20px;
+    border: 3px solid rgb(12, 8, 240);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.monei{
+    background-color: rgb(182, 177, 241);
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 2px 6px black;
+    width: 30%;
+    text-align:center;
+    margin: 10px;
+}

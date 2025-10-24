@@ -1,0 +1,28 @@
+*{
+    box-sizing: border-box;
+}
+
+.conteiner{
+    width: 100%;
+    overflow: auto;
+}
+
+.caixa {
+    width: 50%;
+    height: 150px;
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+    line-height: 150px;
+    margin: 10px;
+}
+
+.esquerda{
+
+    float: right;
+}
+
+p{
+    display: block;
+    clear: both;
+}

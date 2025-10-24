@@ -1,0 +1,19 @@
+html {
+    font-size: 16px;
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+p{
+    font-size: 1.2em;
+    width: 30%;
+}
+
+.box{
+    width: 50vi;
+    height: 20vh;
+    background-color: rgb(0, 102, 255);
+    margin: 20px auto;
+}
